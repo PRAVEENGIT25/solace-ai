@@ -3,7 +3,6 @@ import {
   ArrowUp,
   Clock,
   Globe,
-  Leaf,
   Mic,
   MicOff,
   Plus,
@@ -16,6 +15,7 @@ import BreathingModal from './components/BreathingModal.jsx';
 import HistoryDrawer from './components/HistoryDrawer.jsx';
 import SettingsModal from './components/SettingsModal.jsx';
 import InlineWidget from './components/InlineWidgets.jsx';
+import UnicornIcon from './components/UnicornIcon.jsx';
 
 const FALLBACK_LANGUAGES = [
   { code: 'auto', label: 'Auto-detect', nativeLabel: 'Auto' },
@@ -396,7 +396,7 @@ export default function App() {
           }}
         >
           <span className="brand-mark">
-            <Leaf size={18} strokeWidth={1.8} />
+            <UnicornIcon size={24} />
           </span>
           <span className="brand-name">Solace</span>
         </a>
@@ -491,6 +491,7 @@ export default function App() {
           {messages.length === 0 ? (
             <section className="welcome-view">
               <div className="welcome-badge">
+                <UnicornIcon size={16} />
                 <span>Quiet space · Voice &amp; text · Any language</span>
               </div>
               <h1 className="welcome-title">

@@ -77,11 +77,11 @@ body {
 }
 
 .brand-mark {
-  width: 34px;
-  height: 34px;
+  width: 36px;
+  height: 36px;
   border-radius: 12px;
-  background: var(--accent-tint);
-  color: var(--accent);
+  background: var(--lavender-tint);
+  border: 1px solid #e4e0ec;
   display: grid;
   place-items: center;
 }
